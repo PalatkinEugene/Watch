@@ -1,0 +1,305 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+
+
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+  }
+  
+
+
+.header-content {
+  width: 100%;
+  min-height: 100vh;   /* не фіксована висота */
+  background-color: black;
+
+}
+
+.container {
+  max-width: 1200px;  /* обмежує ширину */
+  margin: 0 auto;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+  
+  .content {
+    display: flex;
+    align-items: center;
+    padding: 70px;
+
+  }
+  
+ 
+  .photo {
+    flex: 1;
+  }
+  
+  .photo img {
+    max-width: 100%;
+    height: auto;
+  }
+
+
+  .text {
+    flex: 1;
+    padding-right: 20px;
+    color: #fff;
+  }
+  
+
+  li{
+    margin-bottom: 15px;
+    margin-top: 14px;
+  }
+
+  h2{
+    text-align: center;
+  }
+  
+  section {
+    padding: 40px;
+  }
+
+
+  .features-content{
+    width: 100vw;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; /
+  }
+
+  #features {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрирование по горизонтали */
+  }
+  
+  .smart-apple {
+    margin-top: 10px; /* Добавляем немного отступа сверху */
+    width: ;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  footer {
+    background-color: #000000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  
+
+  .model-content{
+  width: 100%;
+  margin: 0;
+  padding: 0;
+ 
+   
+  }
+
+  .model {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .model img {
+    width: 180px;
+    flex: auto;
+    margin-bottom: 10px;
+  }
+
+
+  form{
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.959);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 24px;
+    text-align: center;
+  }
+ 
+  form label{
+    color: #ffffff;
+    margin-bottom: 5px;
+  }
+
+  form input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 2px solid #1d1c1c;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+
+  form textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    border: 2px solid #1d1c1c;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+
+  
+@media (max-width: 1000px) {
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .photo img {
+    max-width: 260px;
+  }
+
+  li{
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+}
+  
+
+
+@media (max-width: 768px) {
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .photo img {
+    max-width: 260px;
+  }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    margin-left: 50px;
+  }
+
+  .text {
+    margin-bottom: 30px;
+  }
+
+  .photo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .photo img {
+    width: 70%;
+    max-width: 200px;
+  }
+
+}
+
+
+  @media (max-width: 768px) {
+    .content { /* Клас вашого головного блоку з текстом і фото */
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+ @media (max-width: 768px) {
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .text {
+    margin-bottom: 30px;
+  }
+
+  .photo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .photo img {
+    width: 60%;
+    max-width: 320px;
+  }
+
+  li{
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .photo img {
+    width: 75%;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .smart-apple img {
+    width: 95%;
+  }
+
+  li{
+    font-size: 15px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width:320px){
+  li{
+    font-size: 13px;
+    margin-top: 10px;
+    
+  }
+}
